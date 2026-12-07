@@ -1,0 +1,459 @@
+{
+  "profile": {
+    "name": "Minashree Adhikari",
+    "label": "HELLO, I'M",
+    "headline": "Minashree Adhikari",
+    "designation": "Business Development | Management | Strategy",
+    "intro": "A BBM graduate passionate about business development, organizational growth, and creating meaningful business opportunities.",
+    "availability": "Open to Full-Time Opportunities",
+    "about": [
+      "I am a Bachelor of Business Management graduate from Tribhuvan University with a strong interest in business development, management, entrepreneurship, and organizational growth.",
+      "Through my ten-week internship in the Quality Assurance department at CG Communications Ltd. (CG NET), I gained practical exposure to corporate operations, service quality standards, cross-department collaboration, and customer-focused work, from maintaining the complaints register to calling customers for a satisfaction survey.",
+      "I enjoy exploring business challenges, understanding how organizations run, working with teams, and spotting opportunities for improvement.",
+      "I am now looking for a role where I can apply my academic knowledge, contribute to organizational goals, and keep growing as a business professional."
+    ],
+    "highlights": [
+      {
+        "label": "Qualification",
+        "value": "BBM, Tribhuvan University"
+      },
+      {
+        "label": "Academic Achievement",
+        "value": "3.70 CGPA"
+      },
+      {
+        "label": "Experience",
+        "value": "Quality Assurance Intern, CG NET"
+      },
+      {
+        "label": "Career Focus",
+        "value": "Business Development & Management"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Business Management (BBM)",
+        "institution": "Tribhuvan University",
+        "college": "D.A.V. College",
+        "place": "Bhanimandal, Lalitpur",
+        "period": "Graduated 2026",
+        "grade": "CGPA 3.70"
+      },
+      {
+        "degree": "Higher Secondary Education (+2)",
+        "institution": "D.A.V. College",
+        "track": "Management",
+        "place": "Jawalakhel, Lalitpur",
+        "period": "Completed 2078 BS"
+      },
+      {
+        "degree": "SEE / SLC",
+        "institution": "Pinnacle Scholars Academy",
+        "place": "Kalanki, Kathmandu",
+        "period": "Completed 2075 BS"
+      }
+    ],
+    "experience": [
+      {
+        "role": "Quality Assurance Intern",
+        "organization": "CG Communications Ltd. (CG NET)",
+        "location": "Thapathali, Kathmandu, Nepal",
+        "period": "5 December 2025 – 12 February 2026",
+        "duration": "10 weeks",
+        "department": "Quality Assurance",
+        "summary": "Completed as part of the BBM program. The company's completion letter describes her as dedicated and result-oriented.",
+        "responsibilities": [
+          "Maintained the customer complaints register in Microsoft Excel and followed up on open complaints with the relevant departments.",
+          "Called customers to confirm that resolved complaints were genuinely fixed, and helped run a structured customer satisfaction survey.",
+          "Assisted in verifying that field vendors visited customers as scheduled and that sales information given to customers was accurate.",
+          "Coordinated with Sales, Field Operations, Customer Support and Accounts to keep complaints moving to resolution.",
+          "Compiled survey data in Excel and helped summarize findings for the QA supervisor.",
+          "Supported office administration, including organizing documents and attending team meetings."
+        ]
+      }
+    ],
+    "languages": [
+      "English",
+      "Nepali"
+    ],
+    "interests": [
+      "Travelling",
+      "Singing",
+      "Dancing",
+      "Event Management"
+    ],
+    "contact": {
+      "email": "askaadhikari10@gmail.com",
+      "phone": "9745675620",
+      "location": "Checkpost, Chandragiri, Kathmandu, Nepal",
+      "linkedin": "https://www.linkedin.com/in/minashree-adhikari-b00274381/"
+    }
+  },
+  "skills": [
+    {
+      "name": "Business Planning",
+      "category": "Business & Operations",
+      "order": 1
+    },
+    {
+      "name": "Customer Relationship Management",
+      "category": "Business & Operations",
+      "order": 2
+    },
+    {
+      "name": "Quality Assurance Monitoring",
+      "category": "Business & Operations",
+      "order": 3
+    },
+    {
+      "name": "Complaint Tracking & Follow-up",
+      "category": "Business & Operations",
+      "order": 4
+    },
+    {
+      "name": "Teamwork & Collaboration",
+      "category": "Communication & Collaboration",
+      "order": 1
+    },
+    {
+      "name": "Customer Communication",
+      "category": "Communication & Collaboration",
+      "order": 2
+    },
+    {
+      "name": "Cross-department Coordination",
+      "category": "Communication & Collaboration",
+      "order": 3
+    },
+    {
+      "name": "Active Listening",
+      "category": "Communication & Collaboration",
+      "order": 4
+    },
+    {
+      "name": "Problem Solving",
+      "category": "Research & Analytical",
+      "order": 1
+    },
+    {
+      "name": "Analytical Thinking",
+      "category": "Research & Analytical",
+      "order": 2
+    },
+    {
+      "name": "Research & Analysis",
+      "category": "Research & Analytical",
+      "order": 3
+    },
+    {
+      "name": "Survey Data Compilation",
+      "category": "Research & Analytical",
+      "order": 4
+    },
+    {
+      "name": "Microsoft PowerPoint",
+      "category": "Digital & Technical",
+      "order": 1
+    },
+    {
+      "name": "Microsoft Word",
+      "category": "Digital & Technical",
+      "order": 2
+    },
+    {
+      "name": "Microsoft Excel",
+      "category": "Digital & Technical",
+      "order": 3
+    },
+    {
+      "name": "Photoshop",
+      "category": "Digital & Technical",
+      "order": 4
+    },
+    {
+      "name": "Video Editing",
+      "category": "Digital & Technical",
+      "order": 5
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Internship Completion Letter",
+      "issuer": "CG Communications Ltd.",
+      "category": "Letter",
+      "issuedDate": "12 February 2026",
+      "description": "Confirms a 10-week internship in the Quality Assurance department, from 5 December 2025 to 12 February 2026.",
+      "skills": [
+        "Quality Assurance",
+        "Customer Communication",
+        "Excel"
+      ],
+      "imageUrl": "/images/certificates/internship-letter-cg.jpg",
+      "order": 0,
+      "published": true
+    },
+    {
+      "title": "Photoshop and Video Editing Training",
+      "issuer": "Broadway Infosys, with D.A.V. College",
+      "category": "Certificate",
+      "issuedDate": "19 March 2023",
+      "description": "Certificate of Achievement for successfully completing 30 hours of professional Photoshop and video editing training.",
+      "skills": [
+        "Photoshop",
+        "Video Editing"
+      ],
+      "imageUrl": "/images/certificates/photoshop-video-editing-2023.jpg",
+      "order": 1,
+      "published": true
+    },
+    {
+      "title": "Certificate of Recognition",
+      "issuer": "D.A.V. College",
+      "category": "Recognition",
+      "issuedDate": "15 February 2025",
+      "description": "Awarded for active involvement as a member of the Organizing Committee of the Welcome, Farewell and Award Ceremony 2025.",
+      "skills": [
+        "Event Management",
+        "Teamwork & Collaboration"
+      ],
+      "imageUrl": "/images/certificates/recognition-dav-2025.jpg",
+      "order": 2,
+      "published": true
+    }
+  ],
+  "research": [
+    {
+      "slug": "internship-report-quality-assurance-cg-communications",
+      "title": "An Internship Report on the Quality Assurance Department at CG Communications Limited",
+      "category": "Case Studies",
+      "authorship": "Individual",
+      "period": "December 2025 – May 2026",
+      "summary": "A ten-week study of how quality assurance works inside a Nepali internet service provider, based on direct participation, observation and a customer satisfaction survey. Submitted to the Faculty of Management, Tribhuvan University, in partial fulfillment of the BBM degree.",
+      "sections": [
+        {
+          "heading": "Background",
+          "paragraphs": [
+            "The BBM program at Tribhuvan University includes a compulsory internship in the eighth semester, intended to connect classroom concepts to real organizational practice.",
+            "The internship was completed at CG Communications Limited, known as CG NET, an internet service provider in Nepal and part of the Chaudhary Group. The intern was placed primarily in its Quality Assurance (QA) department, whose role is operational and management-focused rather than technical: verifying field work, checking customer information, managing complaints and monitoring satisfaction."
+          ]
+        },
+        {
+          "heading": "Objectives",
+          "bullets": [
+            "Gain practical experience in a professional business environment and see how management concepts are applied in practice.",
+            "Develop soft skills such as communication, teamwork, time management and professional conduct.",
+            "Learn the operational processes of an internet service provider, specifically in quality assurance."
+          ]
+        },
+        {
+          "heading": "Methodology",
+          "paragraphs": [
+            "The report combines primary and secondary data. Primary data came from daily participation in the work, personal observation, informal discussions with supervisors and colleagues, and a structured weekly log. Secondary data came from company brochures, CG NET website materials and public information on Nepal's telecommunications sector.",
+            "The placement ran for 10 weeks, from 5 December 2025 to 12 February 2026, Sunday to Friday, 11:00 am to 5:00 pm."
+          ]
+        },
+        {
+          "heading": "Organization and industry context",
+          "paragraphs": [
+            "The report profiles CG Communications Ltd., established in June 2021 under the Chaudhary Group, as a fiber-based (FTTH) provider with WiFi 6 in its standard packages, and places it within Nepal's telecommunications sector, citing Nepal Telecommunications Authority figures of more than 29.11 million broadband subscriptions by April 2025.",
+            "It also includes a SWOT analysis of the company and lists industry challenges in Nepal such as difficult terrain, rural-urban digital divide, high infrastructure costs and unstable power supply."
+          ]
+        },
+        {
+          "heading": "Work performed",
+          "bullets": [
+            "Maintained the customer complaints register in Excel and followed up on complaints with the relevant departments.",
+            "Called customers to verify resolved complaints and carried out a structured telephone satisfaction survey.",
+            "Assisted in checking that field vendors visited customers as scheduled.",
+            "Checked that sales information given to customers matched the correct package details.",
+            "Supported general office and documentation tasks."
+          ]
+        },
+        {
+          "heading": "Problems encountered and solutions",
+          "bullets": [
+            "Delayed vendor updates: follow-up calls were scheduled at fixed times and coordinated through the Field Operations team leader.",
+            "Incomplete complaint information: a standard intake format was agreed with the supervisor and shared with Customer Support.",
+            "Large complaint volume: Excel filters and sorting were used, with red, yellow and green colour-coding for open, in-progress and resolved cases.",
+            "Unresponsive or frustrated survey respondents: calls opened with a clear purpose and a calm, empathetic approach, and active complaints were referred to the QA supervisor."
+          ]
+        },
+        {
+          "heading": "Key findings",
+          "paragraphs": [
+            "In the customer satisfaction survey, customers rated field technician behavior highest, at an average of 4 out of 5. Internet speed and reliability, accuracy of sales information, speed of complaint resolution and overall customer service each averaged around 3 out of 5. About 68% of surveyed customers said they would recommend CG NET.",
+            "The report does not state the number of customers surveyed, so these figures are best read as the averages reported from the intern's survey calls, not as a statistically representative result."
+          ]
+        },
+        {
+          "heading": "Conclusion",
+          "paragraphs": [
+            "The report concludes that the internship bridged academic learning and workplace practice, deepened understanding of quality assurance in a service organization, and built practical skills in customer communication, data management and complaint resolution."
+          ]
+        },
+        {
+          "heading": "Lessons learned",
+          "bullets": [
+            "Quality assurance in a service business is about people as much as procedures.",
+            "Clear, polite and empathetic communication is central to any workplace.",
+            "Data management skills such as filtering, sorting and structured entry are essential.",
+            "Departments depend on each other, so coordination matters.",
+            "Problem solving needs adaptability and initiative.",
+            "Structured customer feedback is a powerful tool for improving service."
+          ]
+        },
+        {
+          "heading": "Limitations noted in the report",
+          "bullets": [
+            "Ten weeks was enough for introductory exposure but not deep expertise.",
+            "Sensitive financial and network data were not accessible to interns.",
+            "The placement was limited to the QA department.",
+            "The first weeks were mostly orientation and observation."
+          ]
+        }
+      ],
+      "chart": {
+        "title": "Customer satisfaction survey: reported average ratings",
+        "note": "Scale 1 (very dissatisfied) to 5 (very satisfied). Figures are the averages reported in the internship report; the number of respondents is not stated.",
+        "max": 5,
+        "items": [
+          {
+            "label": "Technician / vendor behavior",
+            "value": 4
+          },
+          {
+            "label": "Internet speed and reliability",
+            "value": 3
+          },
+          {
+            "label": "Accuracy of sales information",
+            "value": 3
+          },
+          {
+            "label": "Speed of complaint resolution",
+            "value": 3
+          },
+          {
+            "label": "Overall customer service",
+            "value": 3
+          }
+        ]
+      },
+      "skills": [
+        "Excel data management",
+        "Customer communication",
+        "Survey design and execution",
+        "Complaint tracking",
+        "Report writing",
+        "Cross-department coordination"
+      ],
+      "relatedArticles": [
+        "complaints-register-quality-lessons",
+        "customer-survey-listening-lessons"
+      ],
+      "order": 0,
+      "published": true
+    }
+  ],
+  "articles": [
+    {
+      "slug": "complaints-register-quality-lessons",
+      "title": "What a Complaints Register Taught Me About Quality",
+      "excerpt": "My main daily task as a QA intern was a spreadsheet. It turned out to be a lesson in how service quality is actually built.",
+      "category": "Business & Management",
+      "readingMinutes": 3,
+      "relatedResearch": "internship-report-quality-assurance-cg-communications",
+      "sourceNote": "Reflection based on my internship report. The report itself is not published here.",
+      "published": true,
+      "content": [
+        {
+          "type": "p",
+          "text": "During my ten weeks in the Quality Assurance department at CG Communications (CG NET), the task I did most often was also the least glamorous: keeping the customer complaints register up to date in Microsoft Excel."
+        },
+        {
+          "type": "h2",
+          "text": "What the register actually did"
+        },
+        {
+          "type": "p",
+          "text": "Every complaint passed on by Customer Support went into the register with its date, the customer's name and contact number, the area, the type of complaint, the department it was assigned to, the action taken and the date it was resolved. I then followed up with the relevant team, such as Field Operations or Sales, and updated the entry."
+        },
+        {
+          "type": "p",
+          "text": "That sounds mechanical, but the register gave management a way to see what kinds of problems customers faced and made sure no complaint was quietly forgotten."
+        },
+        {
+          "type": "h2",
+          "text": "Two small fixes that helped"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "As the number of complaints grew, it became hard to see which were still open. Filtering and sorting by status and date, plus a red, yellow and green colour code for open, in-progress and resolved cases, made the oldest unresolved items visible.",
+            "Some complaints arrived without an address, a phone number or a clear description. After discussing it with my supervisor, we agreed on a simple standard format for intake and shared it with Customer Support. Completeness improved over time."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "What I took from it"
+        },
+        {
+          "type": "p",
+          "text": "Before this internship I thought of quality mostly as inspecting products. In a service company it also means vendors arriving on time, customers hearing accurate information from sales, and complaints being handled promptly and respectfully."
+        },
+        {
+          "type": "p",
+          "text": "For me the practical lesson is that simple tools, used consistently, can carry a lot of weight. A well-kept register is not impressive to look at, but it is how an organization keeps its promise to each customer."
+        }
+      ]
+    },
+    {
+      "slug": "customer-survey-listening-lessons",
+      "title": "Listening on the Line: Lessons from a Customer Satisfaction Survey",
+      "excerpt": "Calling real customers with a structured survey taught me more about communication, and about service, than any classroom exercise.",
+      "category": "Research Insights",
+      "readingMinutes": 3,
+      "relatedResearch": "internship-report-quality-assurance-cg-communications",
+      "sourceNote": "Reflection based on my internship report. The report itself is not published here.",
+      "published": true,
+      "content": [
+        {
+          "type": "p",
+          "text": "One of the most memorable responsibilities of my internship was calling CG NET customers, both to check that resolved complaints were truly resolved and to carry out a structured satisfaction survey for the QA department."
+        },
+        {
+          "type": "h2",
+          "text": "How the survey worked"
+        },
+        {
+          "type": "p",
+          "text": "Customers were asked to rate their experience on a scale from 1 to 5 across areas such as internet speed and reliability, technician behavior, accuracy of sales information, complaint resolution speed and overall customer service. They were also asked whether they would recommend CG NET and invited to add feedback. I recorded the answers and compiled them in Excel for the QA supervisor."
+        },
+        {
+          "type": "h2",
+          "text": "What the numbers suggested"
+        },
+        {
+          "type": "p",
+          "text": "In the averages reported in my internship report, field technicians scored highest at about 4 out of 5, while the other areas sat around 3 out of 5. About 68% of surveyed customers said they would recommend CG NET. My report does not state how many customers were surveyed, so I treat these as indicative findings from my calls rather than a statistically representative result."
+        },
+        {
+          "type": "h2",
+          "text": "Learning to listen"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Some customers were unresponsive or frustrated about unresolved problems. Explaining the purpose of the call clearly and staying calm and empathetic made conversations easier.",
+            "If a customer raised an active complaint during the call, I noted it and referred it to the QA supervisor for follow-up.",
+            "Neutral, non-leading questions and careful recording mattered as much as the questions themselves."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The survey showed me how structured customer feedback surfaces issues, such as complaint resolution speed and the accuracy of sales information, that are hard to see from inside the organization. Hearing customers directly made the work feel meaningful."
+        }
+      ]
+    }
+  ]
+}
